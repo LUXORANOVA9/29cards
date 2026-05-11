@@ -18,7 +18,7 @@
     "@opentelemetry/sdk-node": "^0.41.0",
     "@opentelemetry/instrumentation-express": "^0.41.0",
     "@opentelemetry/instrumentation-http": "^0.41.0",
-    "@opentelemetry/exporter-prometheus": "^0.41.0",
+    "@opentelemetry/exporter-prometheus": "^0.217.0",
     "@opentelemetry/exporter-jaeger": "^1.21.0",
     "@opentelemetry/resources": "^1.21.0",
     "@opentelemetry/auto-instrumentations-node": "^0.41.0"
