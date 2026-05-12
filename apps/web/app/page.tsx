@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Card, DECK, getHandRank, getLowestWinsHandRank, getMuflisHandRank } from '@29cards/game-engine';
 
 type GameMode = 'Standard' | 'Lowest Wins' | 'Muflis';
